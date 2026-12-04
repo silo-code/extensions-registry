@@ -3,6 +3,42 @@
   "repo": "silo-code/silo-extensions",
   "versions": [
     {
+      "version": "0.2.1",
+      "tag": "local-web-viewer@v0.2.1",
+      "name": "Local Web Viewer",
+      "tarballUrl": "https://github.com/silo-code/silo-extensions/releases/download/local-web-viewer%40v0.2.1/silo-extensions-local-web-viewer-0.2.1.tgz",
+      "mirrorUrl": null,
+      "sha256": "ce6658229bc185330e22a0c700b40ce02c3d32a46c378bbb95b0eb4199e723e6",
+      "size": 19854,
+      "engine": "^0.64.0",
+      "permissions": [
+        "webview"
+      ],
+      "permissionsWidened": false,
+      "provenance": "none",
+      "publishedAt": "2026-12-04T21:38:42Z",
+      "downloads": 0,
+      "yanked": null
+    },
+    {
+      "version": "0.2.0",
+      "tag": "local-web-viewer@v0.2.0",
+      "name": "Local Web Viewer",
+      "tarballUrl": "https://github.com/silo-code/silo-extensions/releases/download/local-web-viewer%40v0.2.0/silo-extensions-local-web-viewer-0.2.0.tgz",
+      "mirrorUrl": null,
+      "sha256": "aa7637b50913f2a8b024d472c19e3b1df5902092bb8f0b5d1e3c883ad4da0935",
+      "size": 19861,
+      "engine": "^0.35.0",
+      "permissions": [
+        "webview"
+      ],
+      "permissionsWidened": false,
+      "provenance": "none",
+      "publishedAt": "2026-12-04T21:07:13Z",
+      "downloads": 1,
+      "yanked": null
+    },
+    {
       "version": "0.1.6",
       "tag": "local-web-viewer@v0.1.6",
       "name": "Local Web Viewer",
@@ -17,7 +53,7 @@
       "permissionsWidened": false,
       "provenance": "none",
       "publishedAt": "2026-07-22T15:45:23Z",
-      "downloads": 1161,
+      "downloads": 1162,
       "yanked": null
     },
     {
@@ -103,5 +139,5 @@
     }
   ],
   "repoAvailable": true,
-  "lastCheckedAt": "2026-12-04T13:40:27.509Z"
+  "lastCheckedAt": "2026-12-04T21:52:31.309Z"
 }
