@@ -3,6 +3,60 @@
   "repo": "silo-code/silo-extensions",
   "versions": [
     {
+      "version": "0.4.0",
+      "tag": "local-web-viewer@v0.4.0",
+      "name": "Local Web Viewer",
+      "tarballUrl": "https://github.com/silo-code/silo-extensions/releases/download/local-web-viewer%40v0.4.0/silo-extensions-local-web-viewer-0.4.0.tgz",
+      "mirrorUrl": null,
+      "sha256": "acccee25032f6e9ce45fcf7116c17b004f95d6ec74f80624bc0d82c0413fff22",
+      "size": 21578,
+      "engine": "^0.65.0",
+      "permissions": [
+        "webview"
+      ],
+      "permissionsWidened": false,
+      "provenance": "none",
+      "publishedAt": "2026-12-07T21:39:04Z",
+      "downloads": 0,
+      "yanked": null
+    },
+    {
+      "version": "0.3.1",
+      "tag": "local-web-viewer@v0.3.1",
+      "name": "Local Web Viewer",
+      "tarballUrl": "https://github.com/silo-code/silo-extensions/releases/download/local-web-viewer%40v0.3.1/silo-extensions-local-web-viewer-0.3.1.tgz",
+      "mirrorUrl": null,
+      "sha256": "399db6fa8d0aa70910938376eb520c125aed98ec2b0472c53ace6b8bc2205af5",
+      "size": 21089,
+      "engine": "^0.65.0",
+      "permissions": [
+        "webview"
+      ],
+      "permissionsWidened": false,
+      "provenance": "none",
+      "publishedAt": "2026-12-07T21:33:33Z",
+      "downloads": 1,
+      "yanked": null
+    },
+    {
+      "version": "0.3.0",
+      "tag": "local-web-viewer@v0.3.0",
+      "name": "Local Web Viewer",
+      "tarballUrl": "https://github.com/silo-code/silo-extensions/releases/download/local-web-viewer%40v0.3.0/silo-extensions-local-web-viewer-0.3.0.tgz",
+      "mirrorUrl": null,
+      "sha256": "7710193cd1a4cb6f6fb38924a003b70d30ba6a9f96376af123c6c894e134bcae",
+      "size": 20598,
+      "engine": "^0.64.0",
+      "permissions": [
+        "webview"
+      ],
+      "permissionsWidened": false,
+      "provenance": "none",
+      "publishedAt": "2026-12-07T17:34:06Z",
+      "downloads": 1,
+      "yanked": null
+    },
+    {
       "version": "0.2.1",
       "tag": "local-web-viewer@v0.2.1",
       "name": "Local Web Viewer",
@@ -17,7 +71,7 @@
       "permissionsWidened": false,
       "provenance": "none",
       "publishedAt": "2026-12-04T21:38:42Z",
-      "downloads": 11,
+      "downloads": 12,
       "yanked": null
     },
     {
@@ -139,5 +193,5 @@
     }
   ],
   "repoAvailable": true,
-  "lastCheckedAt": "2026-12-07T11:20:30.067Z"
+  "lastCheckedAt": "2026-12-08T00:41:23.526Z"
 }
