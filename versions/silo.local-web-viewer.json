@@ -17,7 +17,7 @@
       "permissionsWidened": false,
       "provenance": "none",
       "publishedAt": "2026-12-07T21:39:04Z",
-      "downloads": 0,
+      "downloads": 1,
       "yanked": null
     },
     {
@@ -35,7 +35,7 @@
       "permissionsWidened": false,
       "provenance": "none",
       "publishedAt": "2026-12-07T21:33:33Z",
-      "downloads": 1,
+      "downloads": 2,
       "yanked": null
     },
     {
@@ -53,7 +53,7 @@
       "permissionsWidened": false,
       "provenance": "none",
       "publishedAt": "2026-12-07T17:34:06Z",
-      "downloads": 1,
+      "downloads": 2,
       "yanked": null
     },
     {
@@ -193,5 +193,5 @@
     }
   ],
   "repoAvailable": true,
-  "lastCheckedAt": "2026-12-08T00:41:23.526Z"
+  "lastCheckedAt": "2026-12-08T11:42:50.764Z"
 }
